@@ -9,8 +9,8 @@
   
   <p><em>Crafting secure decentralized systems from Kediri, Indonesia</em></p>
 
-  <a href="mailto:maulana12.05.2006@gmail.com">
-    <img src="https://img.shields.io/badge/Email-maulana12.05.2006@gmail.com-DDA0DD?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:yasyfinance.9@gmail.com">
+    <img src="https://img.shields.io/badge/Email-yasyfinance.9@gmail.com-DDA0DD?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/ByteBreakerGhost-69">
     <img src="https://img.shields.io/badge/GitHub-ByteBreakerGhost--69-6A0DAD?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
