@@ -24,7 +24,6 @@ Learn deeply. Build boldly. Create with purpose.
 I'm an independent learner who builds AI agents, smart contracts, defensive security tools and playful web worlds. I like understanding how a system works from the inside, so some of my projects start from scratch: a neural network in plain NumPy, or a compiler in Rust.
 
 - **Published:** [SOC Agent Toolkit](https://pypi.org/project/soc-agent-toolkit/), a Python package on PyPI
-- **Awarded:** Silver Medal, OSN-O Mathematics 2025
 - **Exploring:** machine learning, computational economics, cybersecurity and quantum computing
 - **Open to:** collaborations and mentorship
 
